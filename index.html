@@ -1,17 +1,18 @@
 <!DOCTYPE html>
 <html lang="ko">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>광주패거리 SNS</title>
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="style.css" />
 </head>
 <body>
   <header class="top-bar">
     <h1>광주패거리</h1>
+    <button class="prefs-btn" title="닉네임 설정">⚙️</button>
   </header>
 
-  <!-- 스토리 영역 -->
+  <!-- 스토리 -->
   <section class="stories">
     <div class="story"><img src="images/dokkasi.png" alt="독까시"><p>독까시</p></div>
     <div class="story"><img src="images/hyuni.jpeg" alt="현이"><p>현이</p></div>
@@ -19,32 +20,40 @@
     <div class="story"><img src="images/jeongwoo.jpeg" alt="정우"><p>정우</p></div>
     <div class="story"><img src="images/seongguk.jpeg" alt="성국"><p>성국</p></div>
     <div class="story"><img src="images/minji.jpeg" alt="민지"><p>민지</p></div>
-    <div class="story"><img src="images/woong.jpeg" alt="웅이"><p>웅이</p></div>
+    <div class="story"><img src="images/woong.jpeg" alt="웅"><p>웅</p></div>
   </section>
 
-  <!-- 피드 영역 -->
+  <!-- 피드 (7명 전부) -->
   <main class="feed">
 
     <!-- 독까시 -->
     <article class="post">
       <header class="post-head">
         <div class="user">
-          <img src="images/dokkasi.png" alt="독까시">
+          <img src="images/dokkasi.png" alt="독까시" />
           <div class="meta"><strong>독까시</strong><span>방금 전</span></div>
         </div>
       </header>
       <div class="post-media">
-        <img src="images/dokkasi.png" alt="독까시 사진">
+        <img src="images/dokkasi.png" alt="독까시 사진" />
       </div>
       <div class="post-body">
         <div class="actions">
-          <button class="like-btn">♡</button>
-          <button class="comment-btn">💬</button>
-          <button class="share-btn">📤</button>
-          <button class="save-btn">🔖</button>
+          <button class="like-btn" aria-label="좋아요">♡</button>
+          <button class="comment-btn" aria-label="댓글">💬</button>
+          <button class="share-btn" aria-label="공유">📤</button>
+          <button class="save-btn" aria-label="저장">🔖</button>
         </div>
         <p class="likes"><strong>좋아요 <span class="like-count">72</span></strong></p>
-        <p><strong>독까시</strong> 오늘도 광주패거리 모임 완료🔥</p>
+        <p><strong>독까시</strong> 오늘도 모임 완료🔥</p>
+
+        <div class="comments"></div>
+        <div class="comment-box hidden">
+          <button class="emoji-btn" title="이모지">😀</button>
+          <div class="emoji-panel hidden" role="listbox" aria-label="이모지 선택"></div>
+          <input type="text" placeholder="댓글 달기..." />
+          <button class="send-btn">게시</button>
+        </div>
       </div>
     </article>
 
@@ -52,12 +61,12 @@
     <article class="post">
       <header class="post-head">
         <div class="user">
-          <img src="images/hyuni.jpeg" alt="현이">
+          <img src="images/hyuni.jpeg" alt="현이" />
           <div class="meta"><strong>현이</strong><span>1시간 전</span></div>
         </div>
       </header>
       <div class="post-media">
-        <img src="images/hyuni.jpeg" alt="현이 사진">
+        <img src="images/hyuni.jpeg" alt="현이 사진" />
       </div>
       <div class="post-body">
         <div class="actions">
@@ -68,6 +77,14 @@
         </div>
         <p class="likes"><strong>좋아요 <span class="like-count">38</span></strong></p>
         <p><strong>현이</strong> 분위기있는 카페에서 ☕</p>
+
+        <div class="comments"></div>
+        <div class="comment-box hidden">
+          <button class="emoji-btn" title="이모지">😀</button>
+          <div class="emoji-panel hidden" role="listbox" aria-label="이모지 선택"></div>
+          <input type="text" placeholder="댓글 달기..." />
+          <button class="send-btn">게시</button>
+        </div>
       </div>
     </article>
 
@@ -75,12 +92,12 @@
     <article class="post">
       <header class="post-head">
         <div class="user">
-          <img src="images/jeongran.jpeg" alt="정란">
+          <img src="images/jeongran.jpeg" alt="정란" />
           <div class="meta"><strong>정란</strong><span>2시간 전</span></div>
         </div>
       </header>
       <div class="post-media">
-        <img src="images/jeongran.jpeg" alt="정란 사진">
+        <img src="images/jeongran.jpeg" alt="정란 사진" />
       </div>
       <div class="post-body">
         <div class="actions">
@@ -91,6 +108,14 @@
         </div>
         <p class="likes"><strong>좋아요 <span class="like-count">56</span></strong></p>
         <p><strong>정란</strong> 오늘은 편한 하루 💜</p>
+
+        <div class="comments"></div>
+        <div class="comment-box hidden">
+          <button class="emoji-btn" title="이모지">😀</button>
+          <div class="emoji-panel hidden" role="listbox" aria-label="이모지 선택"></div>
+          <input type="text" placeholder="댓글 달기..." />
+          <button class="send-btn">게시</button>
+        </div>
       </div>
     </article>
 
@@ -98,12 +123,12 @@
     <article class="post">
       <header class="post-head">
         <div class="user">
-          <img src="images/jeongwoo.jpeg" alt="정우">
+          <img src="images/jeongwoo.jpeg" alt="정우" />
           <div class="meta"><strong>정우</strong><span>어제</span></div>
         </div>
       </header>
       <div class="post-media">
-        <img src="images/jeongwoo.jpeg" alt="정우 사진">
+        <img src="images/jeongwoo.jpeg" alt="정우 사진" />
       </div>
       <div class="post-body">
         <div class="actions">
@@ -113,7 +138,15 @@
           <button class="save-btn">🔖</button>
         </div>
         <p class="likes"><strong>좋아요 <span class="like-count">41</span></strong></p>
-        <p><strong>정우</strong> 오늘도 브이 ✌</p>
+        <p><strong>정우</strong> 브이 ✌</p>
+
+        <div class="comments"></div>
+        <div class="comment-box hidden">
+          <button class="emoji-btn" title="이모지">😀</button>
+          <div class="emoji-panel hidden" role="listbox" aria-label="이모지 선택"></div>
+          <input type="text" placeholder="댓글 달기..." />
+          <button class="send-btn">게시</button>
+        </div>
       </div>
     </article>
 
@@ -121,12 +154,12 @@
     <article class="post">
       <header class="post-head">
         <div class="user">
-          <img src="images/seongguk.jpeg" alt="성국">
+          <img src="images/seongguk.jpeg" alt="성국" />
           <div class="meta"><strong>성국</strong><span>2일 전</span></div>
         </div>
       </header>
       <div class="post-media">
-        <img src="images/seongguk.jpeg" alt="성국 사진">
+        <img src="images/seongguk.jpeg" alt="성국 사진" />
       </div>
       <div class="post-body">
         <div class="actions">
@@ -136,7 +169,15 @@
           <button class="save-btn">🔖</button>
         </div>
         <p class="likes"><strong>좋아요 <span class="like-count">88</span></strong></p>
-        <p><strong>성국</strong> 운동은 배신하지 않는다 💪</p>
+        <p><strong>성국</strong> 운동은 배신 안 한다 💪</p>
+
+        <div class="comments"></div>
+        <div class="comment-box hidden">
+          <button class="emoji-btn" title="이모지">😀</button>
+          <div class="emoji-panel hidden" role="listbox" aria-label="이모지 선택"></div>
+          <input type="text" placeholder="댓글 달기..." />
+          <button class="send-btn">게시</button>
+        </div>
       </div>
     </article>
 
@@ -144,12 +185,12 @@
     <article class="post">
       <header class="post-head">
         <div class="user">
-          <img src="images/minji.jpeg" alt="민지">
+          <img src="images/minji.jpeg" alt="민지" />
           <div class="meta"><strong>민지</strong><span>3일 전</span></div>
         </div>
       </header>
       <div class="post-media">
-        <img src="images/minji.jpeg" alt="민지 사진">
+        <img src="images/minji.jpeg" alt="민지 사진" />
       </div>
       <div class="post-body">
         <div class="actions">
@@ -160,19 +201,27 @@
         </div>
         <p class="likes"><strong>좋아요 <span class="like-count">102</span></strong></p>
         <p><strong>민지</strong> 오늘 ootd 💃</p>
+
+        <div class="comments"></div>
+        <div class="comment-box hidden">
+          <button class="emoji-btn" title="이모지">😀</button>
+          <div class="emoji-panel hidden" role="listbox" aria-label="이모지 선택"></div>
+          <input type="text" placeholder="댓글 달기..." />
+          <button class="send-btn">게시</button>
+        </div>
       </div>
     </article>
 
-    <!-- 웅이 -->
+    <!-- 웅 -->
     <article class="post">
       <header class="post-head">
         <div class="user">
-          <img src="images/woong.jpeg" alt="웅이">
-          <div class="meta"><strong>웅이</strong><span>3일 전</span></div>
+          <img src="images/woong.jpeg" alt="웅" />
+          <div class="meta"><strong>웅</strong><span>3일 전</span></div>
         </div>
       </header>
       <div class="post-media">
-        <img src="images/woong.jpeg" alt="웅이 사진">
+        <img src="images/woong.jpeg" alt="웅 사진" />
       </div>
       <div class="post-body">
         <div class="actions">
@@ -182,13 +231,21 @@
           <button class="save-btn">🔖</button>
         </div>
         <p class="likes"><strong>좋아요 <span class="like-count">64</span></strong></p>
-        <p><strong>웅이</strong> 오늘은 chill 모드 🕶️</p>
+        <p><strong>웅</strong> 오늘은 chill 모드 🕶️</p>
+
+        <div class="comments"></div>
+        <div class="comment-box hidden">
+          <button class="emoji-btn" title="이모지">😀</button>
+          <div class="emoji-panel hidden" role="listbox" aria-label="이모지 선택"></div>
+          <input type="text" placeholder="댓글 달기..." />
+          <button class="send-btn">게시</button>
+        </div>
       </div>
     </article>
 
   </main>
 
-  <!-- 하단 네비게이션 -->
+  <!-- 하단 네비 -->
   <nav class="bottom-nav">
     <button>🏠</button>
     <button>🔍</button>
@@ -196,6 +253,13 @@
     <button>❤️</button>
     <button>👤</button>
   </nav>
+
+  <!-- 하단 안내문 -->
+  <footer class="footer-note">
+    💡 댓글 작성 안내: 처음 닉네임은 기본으로 <strong>“나”</strong> 로 설정됩니다.<br>
+    우측 상단 ⚙️ 버튼을 눌러 원하는 이름(예: <strong>독까시</strong>)으로 변경하면,<br>
+    댓글 달 때 <strong>닉네임 + 내용</strong> 형식으로 표시됩니다.
+  </footer>
 
   <script src="script.js"></script>
 </body>
